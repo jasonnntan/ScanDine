@@ -30,7 +30,7 @@
         {{-- Hero Banner --}}
         <div class="relative h-44 sm:h-48 w-full overflow-hidden bg-gradient-to-br from-red-900 via-red-800 to-orange-700">
             @if ($setting->banner_image)
-                <img src="{{ asset('storage/' . $setting->banner_image) }}" loading="lazy" decoding="async" alt="{{ $setting->restaurant_name }}" class="w-full h-full object-cover">
+                <img src="{{ asset('images/' . $setting->banner_image) }}" loading="lazy" decoding="async" alt="{{ $setting->restaurant_name }}" class="w-full h-full object-cover">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent"></div>
             @endif
 
@@ -118,7 +118,7 @@
                                         {{-- Food Image or Placeholder --}}
                                         <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex-shrink-0 rounded-xl overflow-hidden bg-stone-100">
                                             @if ($item->image)
-                                                <img src="{{ asset('storage/' . $item->image) }}" loading="lazy" alt="{{ $item->name }}" class="w-full h-full object-cover {{ !$isAvailable ? 'grayscale' : '' }}">
+                                                <img src="{{ asset('images/' . $item->image) }}" loading="lazy" alt="{{ $item->name }}" class="w-full h-full object-cover {{ !$isAvailable ? 'grayscale' : '' }}">
                                             @else
                                                 <div class="w-full h-full flex items-center justify-center text-stone-300 text-2xl">🍲</div>
                                             @endif
